@@ -1,8 +1,8 @@
 class Aimonitor < Formula
   desc "Menu bar app showing Claude session and weekly usage (unofficial)"
   homepage "https://github.com/Gauteweb/aimonitor"
-  url "https://github.com/Gauteweb/aimonitor/archive/refs/tags/v1.2.2.tar.gz"
-  sha256 "7b16ea1717c885e67ce37dfeba387862cc4168fc705cbc957f661836c443d17f"
+  url "https://github.com/Gauteweb/aimonitor/archive/refs/tags/v1.2.3.tar.gz"
+  sha256 "feb274e5801bbd9b286b99a293ab2a4df1a052088c0957c1b7a39aae1c638402"
   license "MIT"
 
   depends_on macos: :ventura
