@@ -32,6 +32,16 @@ brew install gauteweb/tap/brushtastic
 open "$(brew --prefix brushtastic)/Brushtastic.app"
 ```
 
+## Filetastic
+
+macOS file explorer with a browser-style address bar and one button for hidden files — same look and themes as
+FediMactastic. See [Gauteweb/Filetastic](https://github.com/Gauteweb/Filetastic) for details.
+
+```sh
+brew install gauteweb/tap/filetastic
+open "$(brew --prefix filetastic)/Filetastic.app"
+```
+
 ## FediMactastic
 
 macOS client for the Fediverse (Pleroma, Akkoma, GoToSocial and Mastodon) — the Mac edition of
