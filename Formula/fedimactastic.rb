@@ -1,8 +1,8 @@
 class Fedimactastic < Formula
   desc "Fediverse client for Pleroma, Akkoma, GoToSocial and Mastodon (Mac edition of Feditastic)"
   homepage "https://github.com/Gauteweb/FediMactastic"
-  url "https://github.com/Gauteweb/FediMactastic/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "4ff3880637105d59fae2bf493ef6d65884baa249c233d571ecc4e6479f779973"
+  url "https://github.com/Gauteweb/FediMactastic/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "04ff0398b55bb494da44d42b606b33aa427ad9950031c34da8ba8358d2299972"
   license "GPL-3.0-or-later"
 
   depends_on macos: :sonoma
