@@ -22,6 +22,10 @@ class Filetastic < Formula
 
       To browse the Trash and other protected folders, give Filetastic
       "Full Disk Access" in System Settings > Privacy & Security.
+      If Filetastic doesn't show up when you click + and search, drag the
+      app into the list instead (Spotlight doesn't index Homebrew's folder).
+      To show the app in Finder:
+        open -R "#{opt_prefix}/Filetastic.app"
 
       After `brew upgrade filetastic`, quit the running app and open it again.
     EOS
