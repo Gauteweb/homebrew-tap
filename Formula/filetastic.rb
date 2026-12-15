@@ -1,8 +1,8 @@
 class Filetastic < Formula
   desc "File explorer with a browser-style address bar and one button for hidden files"
   homepage "https://github.com/Gauteweb/Filetastic"
-  url "https://github.com/Gauteweb/Filetastic/archive/refs/tags/v1.8.1.tar.gz"
-  sha256 "8bf0ca9a827a02b1e3b99bdadc8191dcf0de55096f7ac55469bad2e00dee32ef"
+  url "https://github.com/Gauteweb/Filetastic/archive/refs/tags/v1.9.tar.gz"
+  sha256 "906a65ed98f5354b308ac168e3aafce95ca7c1ed80eb9e6c6787e8b51a54bc32"
   license "GPL-3.0-or-later"
 
   depends_on macos: :sonoma
