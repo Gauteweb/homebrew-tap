@@ -1,8 +1,8 @@
 class AimonitorMistralVibe < Formula
   desc "Menu bar app showing Mistral Vibe usage and API requests (unofficial)"
   homepage "https://github.com/Gauteweb/aimonitor"
-  url "https://github.com/Gauteweb/aimonitor/archive/refs/tags/mistral-vibe-v1.2.tar.gz"
-  sha256 "f84ef6efbb25f1596096c32330ed6c21c394b6df9a91585061f4198dc8147089"
+  url "https://github.com/Gauteweb/aimonitor/archive/refs/tags/mistral-vibe-v1.2.1.tar.gz"
+  sha256 "0579441fe19e87e59b81c10c5be1fcb1bddf7bc54c741ba8ba0cbacc281eabed"
   license "MIT"
 
   depends_on macos: :ventura
