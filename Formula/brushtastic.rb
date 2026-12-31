@@ -5,7 +5,7 @@ class Brushtastic < Formula
   sha256 "369d30c79d8c33756a2a4005bb895de9699462708d5414c74fcae797bae403a4"
   license "MIT"
 
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   def install
     system "./build.sh"
