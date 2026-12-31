@@ -1,8 +1,8 @@
 class Brushtastic < Formula
   desc "Menu bar app for drawing temporary, fading annotations over the whole screen"
   homepage "https://github.com/Gauteweb/Brushtastic"
-  url "https://github.com/Gauteweb/Brushtastic/archive/refs/tags/v1.1.2.tar.gz"
-  sha256 "3a826553315a7fa2f33d04563693ed291601e16175786cb2957f7ec70a73d6b1"
+  url "https://github.com/Gauteweb/Brushtastic/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "369d30c79d8c33756a2a4005bb895de9699462708d5414c74fcae797bae403a4"
   license "MIT"
 
   depends_on macos: :ventura
